@@ -39,7 +39,7 @@
         <p class="job-meta">Patron Points Inc, Woodbury, MN | October 2025 to Present</p>
         <p class="job-scope">Design and build internal AI systems while running the platform and release infrastructure behind more than 300 white-label iOS and Android apps in production. On-call owner and final escalation point for production incidents.</p>
         <ul>
-          <li>Architected, built and deployed a general-purpose, self-hosted AI agent platform to production on Kubernetes. A deterministic dispatcher launches isolated Kubernetes jobs to execute agent tasks. The platform includes MCP tool servers, a supervisor, an API and a CLI.</li>
+          <li>Architected, built and deployed a general-purpose, self-hosted AI agent platform to production on Kubernetes. A deterministic dispatcher launches isolated Kubernetes jobs to execute agent tasks. The platform includes MCP tool servers, a supervisor, an API and a CLI, with Apache Airflow running scheduled agent jobs.</li>
           <li>Built the platform around self-hosted LLM inference with Ollama, PostgreSQL and pgvector for tool retrieval and agent context, and OpenSearch for agent output and logs.</li>
           <li>Leading AI enablement for the IT organization. Delivered initial training on the platform and am onboarding development and infrastructure engineers to build agents, integrate MCP tools, find use cases and decide when an agent is the right tool.</li>
           <li>Built checks so an agent's output is reviewed before any later step relies on it. Access uses company single sign-on (Keycloak), role-based permissions, hashed API keys and an audit record for every authenticated action.</li>
@@ -48,6 +48,7 @@
           <li>Built a Kubernetes pipeline that generates tens of thousands of marketing images from business data in a single day. The manual process it replaced took a month.</li>
           <li>Rebuilt the mobile build system as a set of small Python services behind one API that provisions, builds, signs and ships each app. It supports all 300+ iOS and Android apps. A full rebuild of the fleet is about 600 build jobs and takes 24 to 48 hours.</li>
           <li>Built a self-service deployment platform and am leading the company-wide CI/CD migration from Azure DevOps to GitHub Actions. The platform checks a team's code, runs tests and security scans, builds a container image and deploys it to Kubernetes.</li>
+          <li>Led and completed the company's migration from on-premises Active Directory to Microsoft Entra ID for SOC 2, with no disruption to users or applications. Linked all 69 staff accounts, enforced MFA through Conditional Access for staff and the VPN, and moved more than a dozen applications from LDAP to LDAPS.</li>
         </ul>
       </div>
 
@@ -85,8 +86,8 @@
         <li><strong>Development tools:</strong> Claude Code, Codex, Cursor, GitHub Copilot</li>
         <li><strong>Languages and backend:</strong> Python, Flask, FastAPI, TypeScript, JavaScript, Vue, React, SQL, Bash, REST APIs, webhooks</li>
         <li><strong>Data:</strong> PostgreSQL, MySQL, OpenSearch (Elasticsearch fork), pgvector (vector database)</li>
-        <li><strong>Infrastructure:</strong> Kubernetes, Helm, FluxCD, Docker, k3s, CI/CD, GitHub Actions, Azure DevOps, Terraform, Ansible, Linux</li>
-        <li><strong>Cloud and operations:</strong> GCP, Azure, Firebase, Grafana, OpenTelemetry, Keycloak, OIDC, OpenBao (HashiCorp Vault fork)</li>
+        <li><strong>Infrastructure:</strong> Kubernetes, Helm, FluxCD, Docker, k3s, Apache Airflow, CI/CD, GitHub Actions, Azure DevOps, Terraform, Ansible, Linux</li>
+        <li><strong>Cloud and operations:</strong> GCP, Azure, Firebase, Grafana, OpenTelemetry, Keycloak, OIDC, Entra ID, Conditional Access, MFA, OpenBao (HashiCorp Vault fork)</li>
       </ul>
 
       <h4 class="section-title">Professional Development</h4>

@@ -31,7 +31,7 @@
     </header>
     <div class="resume-content">
       <h4 class="section-title">Professional Summary</h4>
-      <p>AI engineer and U.S. Navy veteran with seven years in IT. I build AI agents and generative AI apps powered by LLMs, along with the infrastructure they run on. At Patron Points I built and deployed a self-hosted AI agent platform to production and now train developers and infrastructure engineers to build agents and identify practical use cases. I also run the systems that build and release more than 300 production mobile apps. Before that I spent six years as the only IT person and in-house developer at a 120-person moving company, where I built the business apps, APIs and integrations the company ran on.</p>
+      <p>AI engineer and U.S. Navy veteran with seven years in IT. I build AI agents and generative AI apps powered by LLMs, along with the infrastructure they run on. At Patron Points I built a self-hosted AI agent platform, recently launched it in production and am onboarding our developers and infrastructure engineers onto it. I also run the systems that build and release more than 300 production mobile apps. Before that I spent six years as the only IT person and in-house developer at a 120-person moving company, where I built the business apps, APIs and integrations the company ran on.</p>
 
       <h4 class="section-title">Experience</h4>
       <div class="job-block">
@@ -41,8 +41,8 @@
         <ul>
           <li>Architected, built and deployed a general-purpose, self-hosted AI agent platform to production on Kubernetes. A deterministic dispatcher launches isolated Kubernetes jobs to execute agent tasks. The platform includes MCP tool servers, a supervisor, an API and a CLI.</li>
           <li>Built the platform around self-hosted LLM inference with Ollama, PostgreSQL and pgvector for tool retrieval and agent context, and OpenSearch for agent output and logs.</li>
-          <li>Lead internal AI enablement across the entire IT organization, training development and infrastructure engineers to build agents, integrate MCP tools, identify use cases and decide when agentic automation is appropriate.</li>
-          <li>Designed checks so an agent's output is reviewed before any later step relies on it. The access design uses company single sign-on (Keycloak), role-based permissions, hashed API keys and an audit record for every authenticated action.</li>
+          <li>Leading AI enablement for the IT organization. Delivered initial training on the platform and am onboarding development and infrastructure engineers to build agents, integrate MCP tools, find use cases and decide when an agent is the right tool.</li>
+          <li>Built checks so an agent's output is reviewed before any later step relies on it. Access uses company single sign-on (Keycloak), role-based permissions, hashed API keys and an audit record for every authenticated action.</li>
           <li>Built the shared logging layer that records agent events, work reports and audit records in PostgreSQL and OpenSearch. It buffers and retries writes, counts any events it has to drop and expires old data on a schedule. Added CI checks for leaked secrets, database migrations and integration tests (pytest).</li>
           <li>Loaded more than 100,000 past Freshservice support tickets into self-hosted OpenSearch, pacing the import to stay within the API's rate limits. The tickets support search and retrieval for the agent platform.</li>
           <li>Built a Kubernetes pipeline that generates tens of thousands of marketing images from business data in a single day. The manual process it replaced took a month.</li>
@@ -81,7 +81,7 @@
 
       <h4 class="section-title">Core Skills</h4>
       <ul class="skills-list">
-        <li><strong>AI and agents:</strong> AI enablement, agent development, AI agents, agent orchestration, LLMs, generative AI, tool calling, MCP, RAG, embeddings, pgvector, Ollama, llama.cpp, OpenAI API, output verification</li>
+        <li><strong>AI and agents:</strong> AI agents, agent development, agent orchestration, LLMs, generative AI, tool calling, MCP, RAG, embeddings, pgvector, Ollama, llama.cpp, OpenAI API, output verification, AI enablement</li>
         <li><strong>Development tools:</strong> Claude Code, Codex, Cursor, GitHub Copilot</li>
         <li><strong>Languages and backend:</strong> Python, Flask, FastAPI, TypeScript, JavaScript, Vue, React, SQL, Bash, REST APIs, webhooks</li>
         <li><strong>Data:</strong> PostgreSQL, MySQL, OpenSearch (Elasticsearch fork), pgvector (vector database)</li>
